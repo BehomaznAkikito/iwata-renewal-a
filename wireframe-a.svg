@@ -1,0 +1,362 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1660 1994" width="1660" height="1994" font-family="'Hiragino Sans','Yu Gothic','Noto Sans CJK JP','Noto Sans JP',sans-serif"><title>A　来院直行型：「今やってる？ どこ？」に最初の画面で答える</title>
+<rect x="0" y="0" width="1660" height="1994" rx="0" fill="#fafafa" stroke="none" stroke-width="1"/>
+<text x="40" y="42" font-size="26" fill="#2b2b2b" font-weight="700" text-anchor="start">A　来院直行型：「今やってる？ どこ？」に最初の画面で答える</text>
+<text x="40" y="70" font-size="14" fill="#555" font-weight="400" text-anchor="start">予約制ではない院なので、サイトを見た人の次の行動は「そのまま歩いて行く」か「電話する」。6ページ構成は残す。</text>
+<text x="40" y="98" font-size="12" fill="#8a8a8a" font-weight="700" text-anchor="start">PC（幅1280pxを縮小）</text>
+<text x="985" y="98" font-size="12" fill="#8a8a8a" font-weight="700" text-anchor="start">スマホ（幅390pxを縮小）</text>
+<text x="1325" y="98" font-size="12" fill="#8a8a8a" font-weight="700" text-anchor="start">この順番にした理由</text>
+<rect x="40" y="110" width="900" height="58" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<rect x="64" y="126" width="26" height="26" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<text x="98" y="145" font-size="17" fill="#2b2b2b" font-weight="700" text-anchor="start">いわた接骨院</text>
+<text x="245" y="144" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="start">はじめての方へ</text>
+<text x="353" y="144" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="start">施術と機器</text>
+<text x="437" y="144" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="start">料金</text>
+<text x="485" y="144" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="start">患者さまの声</text>
+<text x="581" y="144" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="start">アクセス</text>
+<text x="916" y="145" font-size="15" fill="#1f7a45" font-weight="700" text-anchor="end">電話 03-5926-3250</text>
+<rect x="40" y="168" width="900" height="448" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="76" y="224" font-size="14" fill="#8a8a8a" font-weight="700" text-anchor="start">板橋区大山町の接骨院</text>
+<text x="76" y="272" font-size="32" fill="#2b2b2b" font-weight="700" text-anchor="start">予約はいりません。</text>
+<text x="76" y="316" font-size="32" fill="#2b2b2b" font-weight="700" text-anchor="start">そのままお越しください。</text>
+<rect x="76" y="346" width="390" height="102" rx="6" fill="#e3f1e8" stroke="#1f7a45" stroke-width="1.5"/>
+<text x="94" y="374" font-size="13" fill="#1f7a45" font-weight="700" text-anchor="start">今日（木）の受付</text>
+<text x="94" y="408" font-size="22" fill="#2b2b2b" font-weight="700" text-anchor="start">8:00〜12:30 / 15:00〜20:00</text>
+<text x="94" y="433" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="start">土曜は8:00〜15:00　日曜・祝日は休み</text>
+<rect x="76" y="472" width="190" height="52" rx="5" fill="#1f7a45" stroke="#1f7a45" stroke-width="1.5"/>
+<text x="171" y="503.76" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">道順を見る</text>
+<rect x="276" y="472" width="190" height="52" rx="5" fill="#fff" stroke="#1f7a45" stroke-width="1.5"/>
+<text x="371" y="503.76" font-size="16" fill="#1f7a45" font-weight="700" text-anchor="middle">電話する</text>
+<text x="76" y="556" font-size="13" fill="#2b2b2b" font-weight="400" text-anchor="start">東京都板橋区大山町33-2</text>
+<rect x="496" y="196" width="416" height="392" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="496" y1="196" x2="912" y2="588" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="912" y1="196" x2="496" y2="588" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="599.5" y="380" width="209" height="24" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="704" y="396" font-size="13" fill="#2b2b2b" font-weight="400" text-anchor="middle">外観写真（新しい院・看板入り）</text>
+<circle cx="76" cy="346" r="11" fill="#c8452b"/>
+<text x="76" y="350.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<circle cx="496" cy="196" r="11" fill="#c8452b"/>
+<text x="496" y="200.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<circle cx="76" cy="472" r="11" fill="#c8452b"/>
+<text x="76" y="476.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<rect x="40" y="616" width="900" height="52" rx="0" fill="#fff8e8" stroke="#bdbdbd" stroke-width="1"/>
+<text x="76" y="647" font-size="13" fill="#2b2b2b" font-weight="700" text-anchor="start">お知らせ</text>
+<text x="152" y="647" font-size="13" fill="#2b2b2b" font-weight="400" text-anchor="start">2026年12月　6日・13日・20日・27日は休みます</text>
+<text x="910" y="647" font-size="12" fill="#1f7a45" font-weight="700" text-anchor="end">一覧へ</text>
+<rect x="40" y="668" width="900" height="330" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="76" y="714" font-size="18" fill="#2b2b2b" font-weight="700" text-anchor="start">駅からの道順</text>
+<circle cx="58" cy="708" r="11" fill="#c8452b"/>
+<text x="58" y="712.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<rect x="76" y="734" width="200" height="130" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="76" y1="734" x2="276" y2="864" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="276" y1="734" x2="76" y2="864" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="130.5" y="788" width="91" height="22" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="176" y="802" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="middle">現地で撮る写真</text>
+<text x="76" y="886" font-size="13" fill="#2b2b2b" font-weight="700" text-anchor="start">① 大山駅の出口</text>
+<rect x="76" y="900" width="185" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="76" y="913" width="114.7" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="285" y="734" width="200" height="130" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="285" y1="734" x2="485" y2="864" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="485" y1="734" x2="285" y2="864" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="339.5" y="788" width="91" height="22" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="385" y="802" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="middle">現地で撮る写真</text>
+<text x="285" y="886" font-size="13" fill="#2b2b2b" font-weight="700" text-anchor="start">② 商店街の曲がり角</text>
+<rect x="285" y="900" width="185" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="285" y="913" width="114.7" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="494" y="734" width="200" height="130" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="494" y1="734" x2="694" y2="864" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="694" y1="734" x2="494" y2="864" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="548.5" y="788" width="91" height="22" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="594" y="802" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="middle">現地で撮る写真</text>
+<text x="494" y="886" font-size="13" fill="#2b2b2b" font-weight="700" text-anchor="start">③ 細道の入口</text>
+<rect x="494" y="900" width="185" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="494" y="913" width="114.7" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="703" y="734" width="200" height="130" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="703" y1="734" x2="903" y2="864" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="903" y1="734" x2="703" y2="864" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="757.5" y="788" width="91" height="22" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="803" y="802" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="middle">現地で撮る写真</text>
+<text x="703" y="886" font-size="13" fill="#2b2b2b" font-weight="700" text-anchor="start">④ 院の入口</text>
+<rect x="703" y="900" width="185" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="703" y="913" width="114.7" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<text x="76" y="964" font-size="13" fill="#1f7a45" font-weight="700" text-anchor="start">Googleマップで開く →</text>
+<rect x="40" y="998" width="900" height="250" rx="0" fill="#f3f3f3" stroke="#bdbdbd" stroke-width="1"/>
+<text x="76" y="1044" font-size="18" fill="#2b2b2b" font-weight="700" text-anchor="start">はじめての方へ</text>
+<text x="520" y="1044" font-size="18" fill="#2b2b2b" font-weight="700" text-anchor="start">料金の目安</text>
+<circle cx="58" cy="1038" r="11" fill="#c8452b"/>
+<text x="58" y="1042.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<rect x="76" y="1064" width="124" height="50" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="138" y="1094" font-size="12.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">1 受付</text>
+<rect x="210" y="1064" width="124" height="50" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="272" y="1094" font-size="12.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">2 問診・判別</text>
+<rect x="344" y="1064" width="124" height="50" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="406" y="1094" font-size="12.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">3 物理療法</text>
+<rect x="76" y="1126" width="124" height="50" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="138" y="1156" font-size="12.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">4 手技</text>
+<rect x="210" y="1126" width="124" height="50" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="272" y="1156" font-size="12.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">5 説明</text>
+<rect x="344" y="1126" width="124" height="50" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="406" y="1156" font-size="12.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">6 会計</text>
+<text x="76" y="1218" font-size="13" fill="#1f7a45" font-weight="700" text-anchor="start">流れをくわしく見る →</text>
+<rect x="520" y="1064" width="384" height="104" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<rect x="520" y="1064" width="384" height="26" rx="0" fill="#f3f3f3" stroke="#bdbdbd" stroke-width="1"/>
+<text x="584" y="1081" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">3割負担</text>
+<text x="712" y="1081" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">初検</text>
+<text x="840" y="1081" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">2回目から</text>
+<line x1="520" y1="1090" x2="904" y2="1090" stroke="#bdbdbd" stroke-width="1"/>
+<text x="584" y="1107" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">1部位</text>
+<text x="712" y="1107" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥1,000</text>
+<text x="840" y="1107" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥350</text>
+<line x1="520" y1="1116" x2="904" y2="1116" stroke="#bdbdbd" stroke-width="1"/>
+<text x="584" y="1133" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">2部位</text>
+<text x="712" y="1133" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥1,200</text>
+<text x="840" y="1133" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥500</text>
+<line x1="520" y1="1142" x2="904" y2="1142" stroke="#bdbdbd" stroke-width="1"/>
+<text x="584" y="1159" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">3部位</text>
+<text x="712" y="1159" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥1,400</text>
+<text x="840" y="1159" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥650</text>
+<text x="520" y="1218" font-size="13" fill="#1f7a45" font-weight="700" text-anchor="start">1割・2割、保険外、材料費はこちら →</text>
+<rect x="40" y="1248" width="900" height="210" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<rect x="76" y="1278" width="200" height="150" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="76" y1="1278" x2="276" y2="1428" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="276" y1="1278" x2="76" y2="1428" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="139" y="1341.5" width="74" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="176" y="1356.5" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">院長の写真</text>
+<text x="302" y="1304" font-size="18" fill="#2b2b2b" font-weight="700" text-anchor="start">院長あいさつ</text>
+<rect x="302" y="1324" width="250" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="302" y="1337" width="250" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="302" y="1350" width="250" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="302" y="1363" width="155" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<text x="302" y="1400" font-size="13" fill="#1f7a45" font-weight="700" text-anchor="start">経歴と資格を見る →</text>
+<text x="590" y="1304" font-size="18" fill="#2b2b2b" font-weight="700" text-anchor="start">患者さまの声</text>
+<rect x="590" y="1324" width="310" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="590" y="1337" width="310" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="590" y="1350" width="310" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="590" y="1363" width="192.2" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<text x="590" y="1400" font-size="13" fill="#1f7a45" font-weight="700" text-anchor="start">3件を読む →</text>
+<circle cx="58" cy="1294" r="11" fill="#c8452b"/>
+<text x="58" y="1298.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<rect x="40" y="1458" width="900" height="170" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="76" y="1498" font-size="18" fill="#2b2b2b" font-weight="700" text-anchor="start">受付時間</text>
+<rect x="76" y="1516" width="410" height="78" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<rect x="76" y="1516" width="410" height="26" rx="0" fill="#f3f3f3" stroke="#bdbdbd" stroke-width="1"/>
+<text x="234.729" y="1533" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">月</text>
+<text x="273.386" y="1533" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">火</text>
+<text x="312.043" y="1533" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">水</text>
+<text x="350.7" y="1533" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">木</text>
+<text x="389.357" y="1533" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">金</text>
+<text x="428.014" y="1533" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">土</text>
+<text x="466.671" y="1533" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">日</text>
+<line x1="76" y1="1542" x2="486" y2="1542" stroke="#bdbdbd" stroke-width="1"/>
+<text x="82" y="1559" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="start">8:00〜12:30</text>
+<text x="234.729" y="1559" font-size="11" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="273.386" y="1559" font-size="11" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="312.043" y="1559" font-size="11" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="350.7" y="1559" font-size="11" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="389.357" y="1559" font-size="11" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<line x1="76" y1="1568" x2="486" y2="1568" stroke="#bdbdbd" stroke-width="1"/>
+<text x="82" y="1585" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="start">15:00〜20:00</text>
+<text x="234.729" y="1585" font-size="11" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="273.386" y="1585" font-size="11" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="312.043" y="1585" font-size="11" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="350.7" y="1585" font-size="11" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="389.357" y="1585" font-size="11" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<rect x="408.686" y="1542" width="38.6571" height="52" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="428.014" y="1564" font-size="10" fill="#1f7a45" font-weight="700" text-anchor="middle">8時</text>
+<text x="428.014" y="1578" font-size="9" fill="#1f7a45" font-weight="700" text-anchor="middle">〜15時</text>
+<rect x="447.343" y="1542" width="38.6571" height="52" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="466.671" y="1572" font-size="11" fill="#8a8a8a" font-weight="700" text-anchor="middle">休</text>
+<rect x="520" y="1482" width="384" height="124" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="520" y1="1482" x2="904" y2="1606" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="904" y1="1482" x2="520" y2="1606" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="693" y="1532.5" width="38" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="712" y="1547.5" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">地図</text>
+<rect x="40" y="1628" width="900" height="46" rx="0" fill="#e8e8e8" stroke="#bdbdbd" stroke-width="1"/>
+<text x="64" y="1656" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="start">いわた接骨院　東京都板橋区大山町33-2　03-5926-3250</text>
+<rect x="985" y="110" width="290" height="46" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<rect x="997" y="122" width="22" height="22" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1027" y="139" font-size="14" fill="#2b2b2b" font-weight="700" text-anchor="start">いわた接骨院</text>
+<line x1="1241" y1="126" x2="1261" y2="126" stroke="#2b2b2b" stroke-width="2"/>
+<line x1="1241" y1="133" x2="1261" y2="133" stroke="#2b2b2b" stroke-width="2"/>
+<line x1="1241" y1="140" x2="1261" y2="140" stroke="#2b2b2b" stroke-width="2"/>
+<rect x="985" y="156" width="290" height="300" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="985" y1="156" x2="1275" y2="456" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="1275" y1="156" x2="985" y2="456" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="1099" y="294.5" width="62" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1130" y="309.5" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">外観写真</text>
+<rect x="985" y="456" width="290" height="236" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="999" y="490" font-size="21" fill="#2b2b2b" font-weight="700" text-anchor="start">予約はいりません。</text>
+<text x="999" y="518" font-size="21" fill="#2b2b2b" font-weight="700" text-anchor="start">そのままお越しください。</text>
+<rect x="999" y="536" width="262" height="88" rx="6" fill="#e3f1e8" stroke="#1f7a45" stroke-width="1.5"/>
+<text x="1011" y="559" font-size="12" fill="#1f7a45" font-weight="700" text-anchor="start">今日（木）の受付</text>
+<text x="1011" y="584" font-size="18" fill="#2b2b2b" font-weight="700" text-anchor="start">8:00〜12:30</text>
+<text x="1011" y="609" font-size="18" fill="#2b2b2b" font-weight="700" text-anchor="start">15:00〜20:00</text>
+<text x="999" y="656" font-size="12.5" fill="#2b2b2b" font-weight="400" text-anchor="start">板橋区大山町33-2</text>
+<rect x="985" y="692" width="290" height="46" rx="0" fill="#fff" stroke="#2b2b2b" stroke-width="1"/>
+<rect x="985" y="692" width="96.6667" height="46" rx="0" fill="#1f7a45" stroke="#1f7a45" stroke-width="1"/>
+<text x="1033.33" y="720" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">道順を見る</text>
+<text x="1130" y="720" font-size="12" fill="#2b2b2b" font-weight="700" text-anchor="middle">電話する</text>
+<line x1="1178.33" y1="692" x2="1178.33" y2="738" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1226.67" y="720" font-size="12" fill="#2b2b2b" font-weight="700" text-anchor="middle">受付時間</text>
+<rect x="985" y="744" width="290" height="56" rx="0" fill="#fff8e8" stroke="#bdbdbd" stroke-width="1"/>
+<text x="999" y="767" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="start">お知らせ</text>
+<text x="999" y="786" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="start">12月 6・13・20・27日は休みます</text>
+<rect x="985" y="800" width="290" height="330" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="999" y="834" font-size="16" fill="#2b2b2b" font-weight="700" text-anchor="start">駅からの道順</text>
+<rect x="999" y="850" width="96" height="60" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="999" y1="850" x2="1095" y2="910" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="1095" y1="850" x2="999" y2="910" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="1029" y="869" width="36" height="22" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1047" y="883" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="middle">写真</text>
+<text x="1107" y="870" font-size="12.5" fill="#2b2b2b" font-weight="700" text-anchor="start">① 大山駅の出口</text>
+<rect x="1107" y="882" width="140" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="1107" y="895" width="86.8" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="999" y="918" width="96" height="60" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="999" y1="918" x2="1095" y2="978" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="1095" y1="918" x2="999" y2="978" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="1029" y="937" width="36" height="22" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1047" y="951" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="middle">写真</text>
+<text x="1107" y="938" font-size="12.5" fill="#2b2b2b" font-weight="700" text-anchor="start">② 商店街の曲がり角</text>
+<rect x="1107" y="950" width="140" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="1107" y="963" width="86.8" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="999" y="986" width="96" height="60" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="999" y1="986" x2="1095" y2="1046" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="1095" y1="986" x2="999" y2="1046" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="1029" y="1005" width="36" height="22" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1047" y="1019" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="middle">写真</text>
+<text x="1107" y="1006" font-size="12.5" fill="#2b2b2b" font-weight="700" text-anchor="start">③ 細道の入口</text>
+<rect x="1107" y="1018" width="140" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="1107" y="1031" width="86.8" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="999" y="1054" width="96" height="60" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="999" y1="1054" x2="1095" y2="1114" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="1095" y1="1054" x2="999" y2="1114" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="1029" y="1073" width="36" height="22" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1047" y="1087" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="middle">写真</text>
+<text x="1107" y="1074" font-size="12.5" fill="#2b2b2b" font-weight="700" text-anchor="start">④ 院の入口</text>
+<rect x="1107" y="1086" width="140" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="1107" y="1099" width="86.8" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="985" y="1130" width="290" height="160" rx="0" fill="#f3f3f3" stroke="#bdbdbd" stroke-width="1"/>
+<text x="999" y="1164" font-size="16" fill="#2b2b2b" font-weight="700" text-anchor="start">はじめての方へ</text>
+<rect x="999" y="1178" width="127" height="28" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1062" y="1197" font-size="11.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">1 受付</text>
+<rect x="1132" y="1178" width="127" height="28" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1195" y="1197" font-size="11.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">2 問診・判別</text>
+<rect x="999" y="1212" width="127" height="28" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1062" y="1231" font-size="11.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">3 物理療法</text>
+<rect x="1132" y="1212" width="127" height="28" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1195" y="1231" font-size="11.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">4 手技</text>
+<rect x="999" y="1246" width="127" height="28" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1062" y="1265" font-size="11.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">5 説明</text>
+<rect x="1132" y="1246" width="127" height="28" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1195" y="1265" font-size="11.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">6 会計</text>
+<rect x="985" y="1290" width="290" height="166" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="999" y="1324" font-size="16" fill="#2b2b2b" font-weight="700" text-anchor="start">料金の目安</text>
+<rect x="999" y="1338" width="262" height="104" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<rect x="999" y="1338" width="262" height="26" rx="0" fill="#f3f3f3" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1042.67" y="1355" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">3割負担</text>
+<text x="1130" y="1355" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">初検</text>
+<text x="1217.33" y="1355" font-size="11" fill="#2b2b2b" font-weight="700" text-anchor="middle">2回目から</text>
+<line x1="999" y1="1364" x2="1261" y2="1364" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1042.67" y="1381" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">1部位</text>
+<text x="1130" y="1381" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥1,000</text>
+<text x="1217.33" y="1381" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥350</text>
+<line x1="999" y1="1390" x2="1261" y2="1390" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1042.67" y="1407" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">2部位</text>
+<text x="1130" y="1407" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥1,200</text>
+<text x="1217.33" y="1407" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥500</text>
+<line x1="999" y1="1416" x2="1261" y2="1416" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1042.67" y="1433" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">3部位</text>
+<text x="1130" y="1433" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥1,400</text>
+<text x="1217.33" y="1433" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">¥650</text>
+<rect x="985" y="1456" width="290" height="110" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<rect x="999" y="1472" width="80" height="78" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="999" y1="1472" x2="1079" y2="1550" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="1079" y1="1472" x2="999" y2="1550" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="1021" y="1500" width="36" height="22" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1039" y="1514" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="middle">院長</text>
+<text x="1091" y="1490" font-size="14" fill="#2b2b2b" font-weight="700" text-anchor="start">院長あいさつ</text>
+<rect x="1091" y="1504" width="160" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="1091" y="1517" width="160" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="1091" y="1530" width="99.2" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="985" y="1566" width="290" height="96" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="999" y="1598" font-size="16" fill="#2b2b2b" font-weight="700" text-anchor="start">患者さまの声</text>
+<rect x="999" y="1614" width="262" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="999" y="1627" width="262" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="999" y="1640" width="162.44" height="6" rx="3" fill="#d4d4d4" stroke="none" stroke-width="1"/>
+<rect x="985" y="1662" width="290" height="240" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="999" y="1694" font-size="16" fill="#2b2b2b" font-weight="700" text-anchor="start">受付時間と地図</text>
+<rect x="999" y="1706" width="262" height="78" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<rect x="999" y="1706" width="262" height="26" rx="0" fill="#f3f3f3" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1100.43" y="1723" font-size="9.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">月</text>
+<text x="1125.13" y="1723" font-size="9.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">火</text>
+<text x="1149.84" y="1723" font-size="9.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">水</text>
+<text x="1174.54" y="1723" font-size="9.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">木</text>
+<text x="1199.24" y="1723" font-size="9.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">金</text>
+<text x="1223.95" y="1723" font-size="9.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">土</text>
+<text x="1248.65" y="1723" font-size="9.5" fill="#2b2b2b" font-weight="700" text-anchor="middle">日</text>
+<line x1="999" y1="1732" x2="1261" y2="1732" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1005" y="1749" font-size="9.5" fill="#2b2b2b" font-weight="400" text-anchor="start">8:00〜12:30</text>
+<text x="1100.43" y="1749" font-size="9.5" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="1125.13" y="1749" font-size="9.5" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="1149.84" y="1749" font-size="9.5" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="1174.54" y="1749" font-size="9.5" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="1199.24" y="1749" font-size="9.5" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<line x1="999" y1="1758" x2="1261" y2="1758" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1005" y="1775" font-size="9.5" fill="#2b2b2b" font-weight="400" text-anchor="start">15:00〜20:00</text>
+<text x="1100.43" y="1775" font-size="9.5" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="1125.13" y="1775" font-size="9.5" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="1149.84" y="1775" font-size="9.5" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="1174.54" y="1775" font-size="9.5" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<text x="1199.24" y="1775" font-size="9.5" fill="#1f7a45" font-weight="700" text-anchor="middle">○</text>
+<rect x="1211.59" y="1732" width="24.7029" height="52" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1223.95" y="1754" font-size="8.5" fill="#1f7a45" font-weight="700" text-anchor="middle">8時</text>
+<text x="1223.95" y="1768" font-size="7.5" fill="#1f7a45" font-weight="700" text-anchor="middle">〜15時</text>
+<rect x="1236.3" y="1732" width="24.7029" height="52" rx="0" fill="#fff" stroke="#bdbdbd" stroke-width="1"/>
+<text x="1248.65" y="1762" font-size="9.5" fill="#8a8a8a" font-weight="700" text-anchor="middle">休</text>
+<rect x="999" y="1794" width="262" height="94" rx="0" fill="#dedede" stroke="#bdbdbd" stroke-width="1"/>
+<line x1="999" y1="1794" x2="1261" y2="1888" stroke="#cbcbcb" stroke-width="1"/>
+<line x1="1261" y1="1794" x2="999" y2="1888" stroke="#cbcbcb" stroke-width="1"/>
+<rect x="1111" y="1829.5" width="38" height="23" rx="3" fill="#fff" stroke="none" stroke-width="1"/>
+<text x="1130" y="1844.5" font-size="12" fill="#2b2b2b" font-weight="400" text-anchor="middle">地図</text>
+<rect x="985" y="1902" width="290" height="52" rx="0" fill="#e8e8e8" stroke="#bdbdbd" stroke-width="1"/>
+<text x="997" y="1923" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="start">いわた接骨院　大山町33-2</text>
+<text x="997" y="1941" font-size="11" fill="#2b2b2b" font-weight="400" text-anchor="start">03-5926-3250</text>
+<line x1="32" y1="616" x2="948" y2="616" stroke="#c8452b" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="790" y="607" width="150" height="18" rx="9" fill="#fff" stroke="#c8452b" stroke-width="1"/>
+<text x="865" y="620.5" font-size="11" fill="#c8452b" font-weight="700" text-anchor="middle">ここまで最初の画面</text>
+<line x1="977" y1="738" x2="1283" y2="738" stroke="#c8452b" stroke-width="1.5" stroke-dasharray="7 5"/>
+<rect x="1125" y="729" width="150" height="18" rx="9" fill="#fff" stroke="#c8452b" stroke-width="1"/>
+<text x="1200" y="742.5" font-size="11" fill="#c8452b" font-weight="700" text-anchor="middle">ここまで最初の画面</text>
+<circle cx="1336" cy="124" r="11" fill="#c8452b"/>
+<text x="1336" y="128.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="1355" y="129" font-size="14" fill="#2b2b2b" font-weight="700" text-anchor="start">今日の受付時間</text>
+<text x="1355" y="149" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">今のPC版は右上に小さな文字、表は一番下。曜</text>
+<text x="1355" y="168" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">日を見て「今日」の分だけを大きく出す。</text>
+<circle cx="1336" cy="207" r="11" fill="#c8452b"/>
+<text x="1336" y="211.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="1355" y="212" font-size="14" fill="#2b2b2b" font-weight="700" text-anchor="start">今の外観写真</text>
+<text x="1355" y="232" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">もう公開中のサイトに入っている写真を使う。移</text>
+<text x="1355" y="251" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">転したばかりなので、看板と入口が目印になる。</text>
+<text x="1355" y="270" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">AIが描いた院内や先生の写真は使わない。</text>
+<circle cx="1336" cy="309" r="11" fill="#c8452b"/>
+<text x="1336" y="313.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="1355" y="314" font-size="14" fill="#2b2b2b" font-weight="700" text-anchor="start">ボタンは2つだけ</text>
+<text x="1355" y="334" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">道順と電話。スマホでは画面の下に固定して、二</text>
+<text x="1355" y="353" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">重に置かない。フォームは届かないまま止まって</text>
+<text x="1355" y="372" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">いるので、ここには置かない。</text>
+<circle cx="1336" cy="411" r="11" fill="#c8452b"/>
+<text x="1336" y="415.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<text x="1355" y="416" font-size="14" fill="#2b2b2b" font-weight="700" text-anchor="start">道順は写真で4枚</text>
+<text x="1355" y="436" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">文章だけの道案内より迷いにくい。移転後の道か</text>
+<text x="1355" y="455" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">どうかと撮影は、19日に教え子が現地で確かめ</text>
+<text x="1355" y="474" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">る。</text>
+<circle cx="1336" cy="513" r="11" fill="#c8452b"/>
+<text x="1336" y="517.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<text x="1355" y="518" font-size="14" fill="#2b2b2b" font-weight="700" text-anchor="start">流れと料金を並べる</text>
+<text x="1355" y="538" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">初めての人が次に気にする2つ。トップには目安</text>
+<text x="1355" y="557" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">だけを出して、細かい表は下のページに置く。</text>
+<circle cx="1336" cy="596" r="11" fill="#c8452b"/>
+<text x="1336" y="600.5" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<text x="1355" y="601" font-size="14" fill="#2b2b2b" font-weight="700" text-anchor="start">院長と声は後ろ</text>
+<text x="1355" y="621" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">行くと決めた人が最後に読むもの。機器の紹介は</text>
+<text x="1355" y="640" font-size="12.5" fill="#444" font-weight="400" text-anchor="start">メニューからの下層ページに下げる。</text>
+</svg>

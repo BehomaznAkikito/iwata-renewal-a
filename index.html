@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ワイヤーフレームとHTML試作をくらべる（いわた接骨院 A案）</title>
+<meta name="robots" content="noindex">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+  color: #2b2b2b;
+  background: #f4f4f1;
+  line-height: 1.7;
+}
+header { padding: 1.25rem 1.5rem .75rem; }
+h1 { margin: 0; font-size: 1.25rem; }
+header p { margin: .25rem 0 0; font-size: .875rem; color: #555; }
+.tabs { display: flex; gap: .5rem; padding: 0 1.5rem 1rem; flex-wrap: wrap; }
+.tabs button {
+  padding: .5rem 1rem;
+  border: 2px solid #26744a;
+  border-radius: 999px;
+  background: #fff;
+  color: #26744a;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.tabs button[aria-pressed="true"] { background: #26744a; color: #fff; }
+.tabs a { align-self: center; margin-left: auto; font-size: .875rem; color: #26744a; font-weight: 700; }
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; padding: 0 1.5rem 2rem; }
+.pane { background: #fff; border: 1px solid #ddd; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+.pane h2 { margin: 0; padding: .5rem 1rem; font-size: .875rem; background: #eaf3ee; color: #26744a; }
+.scroll { height: 80vh; overflow: auto; }
+.wire img { display: block; width: auto; max-width: none; }
+.frameBox { height: 80vh; overflow: auto; display: flex; justify-content: center; background: #e8e8e4; }
+.frameBox iframe { border: 0; background: #fff; flex: none; transform-origin: top center; }
+.mode-sp .frameBox iframe { width: 390px; height: 844px; margin: 1rem 0; box-shadow: 0 2px 12px rgba(0,0,0,.15); }
+.mode-pc .frameBox iframe { width: 1280px; height: 1400px; }
+@media (max-width: 900px) {
+  .compare { grid-template-columns: 1fr; }
+  .scroll, .frameBox { height: 70vh; }
+}
+</style>
+</head>
+<body class="mode-sp">
+<header>
+  <h1>ワイヤーフレームとHTML試作をくらべる</h1>
+  <p>いわた接骨院のリニューアルA案（来院直行型）。左がワイヤーフレーム、右がそれをもとに作ったHTMLの試作。公開中のサイトではありません。写真・地図・道順の一部は仮の枠です。</p>
+</header>
+
+<div class="tabs" role="group" aria-label="くらべる画面">
+  <button type="button" data-mode="sp" aria-pressed="true">スマホでくらべる</button>
+  <button type="button" data-mode="pc" aria-pressed="false">PCでくらべる</button>
+  <a href="prototype.html" target="_blank" rel="noopener">試作だけを開く</a>
+</div>
+
+<div class="compare">
+  <section class="pane wire">
+    <h2>ワイヤーフレーム</h2>
+    <div class="scroll" id="wireScroll">
+      <img src="wireframe-a.svg" alt="A案のワイヤーフレーム。PC版、スマホ版、この順番にした理由の3列" id="wireImg">
+    </div>
+  </section>
+  <section class="pane">
+    <h2>HTMLの試作</h2>
+    <div class="frameBox" id="frameBox">
+      <iframe src="prototype.html" title="A案のHTML試作" id="proto"></iframe>
+    </div>
+  </section>
+</div>
+
+<script>
+const buttons = document.querySelectorAll('.tabs button');
+const wireScroll = document.getElementById('wireScroll');
+const wireImg = document.getElementById('wireImg');
+const proto = document.getElementById('proto');
+const frameBox = document.getElementById('frameBox');
+
+// ワイヤーのSVGは幅1660。PC版は x=40〜940、スマホ版は x=985〜1275 にある
+function showWire(mode) {
+  if (mode === 'sp') {
+    wireImg.style.width = '1660px';
+    wireScroll.scrollLeft = 960;
+  } else {
+    const w = wireScroll.clientWidth;
+    wireImg.style.width = Math.round(1660 * (w / 920)) + 'px';
+    wireScroll.scrollLeft = Math.round(30 * (w / 920));
+  }
+  wireScroll.scrollTop = 0;
+}
+
+function fitPc() {
+  const scale = Math.min(1, frameBox.clientWidth / 1280);
+  proto.style.transform = `scale(${scale})`;
+  proto.style.marginBottom = `${-1400 * (1 - scale)}px`;
+}
+
+function setMode(mode) {
+  document.body.className = 'mode-' + mode;
+  buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
+  if (mode === 'pc') fitPc();
+  else { proto.style.transform = ''; proto.style.marginBottom = ''; }
+  showWire(mode);
+}
+
+buttons.forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
+window.addEventListener('resize', () => setMode(document.body.className.replace('mode-', '')));
+wireImg.addEventListener('load', () => setMode('sp'));
+if (wireImg.complete) setMode('sp');
+</script>
+</body>
+</html>

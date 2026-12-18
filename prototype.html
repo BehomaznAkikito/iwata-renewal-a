@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>いわた接骨院 | 池袋から５分・東武東上線大山駅徒歩４分（リニューアル試作A）</title>
+<meta name="robots" content="noindex">
+<style>
+:root {
+  --green: #26744a;
+  --green-dark: #1d5c3a;
+  --green-pale: #eaf3ee;
+  --cream: #f9f6ef;
+  --ink: #2b2b2b;
+  --muted: #666;
+  --line: #dcdcd4;
+  --radius: 12px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body {
+  margin: 0;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--ink);
+  background: var(--cream);
+  padding-bottom: 4.5rem;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--green); }
+h1, h2, h3 { line-height: 1.4; margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+
+/* 試作の目印 */
+.proto {
+  background: #3a3a3a;
+  color: #fff;
+  font-size: .75rem;
+  text-align: center;
+  padding: .25rem 1rem;
+}
+
+/* ヘッダー */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 3.75rem;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+.logo__mark {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: var(--green);
+}
+.menuBtn {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  background: none;
+  display: grid;
+  place-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+.menuBtn span { display: block; width: 22px; height: 2px; background: var(--ink); }
+.nav { display: none; }
+.nav.is-open {
+  display: block;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.nav ul { list-style: none; margin: 0; padding: .5rem 1.25rem 1rem; }
+.nav a {
+  display: block;
+  padding: .75rem 0;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line);
+}
+.header__tel { display: none; }
+
+/* ファーストビュー */
+.hero { padding: 0 0 2rem; }
+.hero__photo { margin: 0 -1.25rem; }
+.photoBox {
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: repeating-linear-gradient(45deg, #e4e2da, #e4e2da 10px, #ebe9e2 10px, #ebe9e2 20px);
+  color: var(--muted);
+  font-size: .8125rem;
+  aspect-ratio: 4 / 3;
+  border-radius: 0;
+}
+.hero__photo .photoBox { aspect-ratio: 4 / 3; }
+.hero__body { padding-top: 1.5rem; }
+.eyebrow { margin: 0 0 .5rem; font-size: .875rem; font-weight: 700; color: var(--green); }
+.hero h1 { font-size: 1.625rem; }
+.today {
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  background: var(--green-pale);
+  border: 2px solid var(--green);
+  border-radius: var(--radius);
+}
+.today__label { margin: 0; font-size: .875rem; font-weight: 700; color: var(--green); }
+.today__time { margin: .25rem 0; font-size: 1.375rem; font-weight: 700; line-height: 1.5; }
+.today__note { margin: 0; font-size: .8125rem; color: var(--muted); }
+.hero__btns { display: none; }
+.hero__addr { margin: 1rem 0 0; font-size: .9375rem; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.25rem;
+  padding: 0 1.5rem;
+  border: 2px solid var(--green);
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.btn--main { background: var(--green); color: #fff; }
+.btn--sub { background: #fff; color: var(--green); }
+
+/* セクション共通 */
+.section { padding: 2.5rem 0; }
+.section--white { background: #fff; }
+.section h2 { font-size: 1.375rem; margin-bottom: 1.25rem; }
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+.more { display: inline-block; margin-top: 1rem; font-weight: 700; text-decoration: none; }
+.more::after { content: " →"; }
+.tag {
+  display: inline-block;
+  margin-left: .5rem;
+  padding: 0 .5rem;
+  border-radius: 4px;
+  background: #fff3d6;
+  color: #8a5a00;
+  font-size: .6875rem;
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+/* お知らせ */
+.news { padding: 1.5rem 0; }
+.news .card { background: #fffaf0; }
+.news h2 { font-size: 1.125rem; margin-bottom: .75rem; }
+.news dl { margin: 0; }
+.news dt { font-weight: 700; font-size: .9375rem; }
+.news dd { margin: .25rem 0 1rem; font-size: .9375rem; }
+.news dd:last-child { margin-bottom: 0; }
+.news ul { margin: .25rem 0 0; padding-left: 1.25rem; }
+
+/* 道順 */
+.route { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; counter-reset: step; }
+.route li { display: grid; grid-template-columns: 7rem 1fr; gap: .75rem; align-items: start; }
+.route .photoBox { aspect-ratio: 4 / 3; border-radius: 8px; font-size: .6875rem; }
+.route h3 { font-size: 1rem; }
+.route p { margin: .25rem 0 0; font-size: .875rem; color: var(--muted); }
+
+/* はじめての方へ・料金 */
+.grid2 { display: grid; gap: 1.25rem; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.steps li {
+  background: var(--green-pale);
+  border-radius: 8px;
+  padding: .625rem .75rem;
+  font-weight: 700;
+  font-size: .9375rem;
+}
+.steps b { color: var(--green); margin-right: .25rem; }
+.price { width: 100%; border-collapse: collapse; font-size: .9375rem; }
+.price caption { text-align: left; font-weight: 700; margin-bottom: .5rem; }
+.price th, .price td { padding: .5rem; border-bottom: 1px solid var(--line); text-align: center; }
+.price thead th { background: var(--green-pale); font-size: .8125rem; }
+.price tbody th { font-weight: 400; }
+
+/* 紹介 */
+.intro p { margin: 0; }
+.intro h2 { font-size: 1.25rem; }
+
+/* 受付時間と地図 */
+.hours { width: 100%; border-collapse: collapse; font-size: .875rem; background: #fff; }
+.hours th, .hours td { border: 1px solid var(--line); padding: .5rem .25rem; text-align: center; }
+.hours thead th { background: var(--green-pale); }
+.hours td.on { color: var(--green); font-weight: 700; }
+.hours td.off { color: #999; }
+.hours__note { margin: .75rem 0 0; font-size: .875rem; }
+.map { margin-top: 1.25rem; }
+.map .photoBox { aspect-ratio: 16 / 10; border-radius: var(--radius); }
+
+/* フッター */
+.footer { background: #2f3b34; color: #e8ece9; padding: 2rem 0; font-size: .875rem; }
+.footer a { color: #fff; }
+.footer p { margin: 0 0 .5rem; }
+.footer small { display: block; margin-top: 1rem; color: #b8c2bc; }
+
+/* スマホの下に固定するボタン */
+.fixedBar {
+  position: fixed;
+  z-index: 100;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: #fff;
+  border-top: 1px solid var(--green);
+}
+.fixedBar a {
+  flex: 1;
+  padding: 1rem 0;
+  text-align: center;
+  font-weight: 700;
+  font-size: .9375rem;
+  text-decoration: none;
+  color: var(--green);
+}
+.fixedBar a + a { border-left: 1px solid var(--line); }
+.fixedBar .fixedBar__main { background: var(--green); color: #fff; }
+
+/* ここからPC（481px以上） */
+@media (min-width: 481px) {
+  body { padding-bottom: 0; }
+  .fixedBar { display: none; }
+  .hero__btns { display: flex; gap: .75rem; margin-top: 1.25rem; flex-wrap: wrap; }
+  .route li { grid-template-columns: 1fr; }
+  .route { grid-template-columns: repeat(2, 1fr); }
+  .route .photoBox { font-size: .75rem; }
+}
+
+@media (min-width: 900px) {
+  .menuBtn { display: none; }
+  .nav, .nav.is-open { display: block; position: static; border: 0; }
+  .nav ul { display: flex; gap: 1.25rem; padding: 0; }
+  .nav a { border: 0; padding: 0; font-size: .875rem; }
+  .nav a:hover { color: var(--green); }
+  .header__tel { display: block; font-weight: 700; color: var(--green); text-decoration: none; }
+
+  .hero { padding: 3rem 0; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+  .hero__photo { margin: 0; order: 2; }
+  .hero__photo .photoBox { border-radius: var(--radius); aspect-ratio: 1 / 1; }
+  .hero__body { padding-top: 0; }
+  .hero h1 { font-size: 2.25rem; }
+  .today__time { font-size: 1.625rem; }
+
+  .route { grid-template-columns: repeat(4, 1fr); }
+  .grid2 { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .accessGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: start; }
+  .map { margin-top: 0; }
+  .map .photoBox { aspect-ratio: 4 / 3; }
+}
+</style>
+</head>
+<body>
+
+<p class="proto">リニューアルの試作（A案・来院直行型）です。公開中のサイトではありません。</p>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true"></span>いわた接骨院</a>
+    <nav class="nav" id="nav" aria-label="メインメニュー">
+      <ul>
+        <li><a href="forGuest.html">はじめての方へ</a></li>
+        <li><a href="instrumentAndTreatment.html">医療器具と治療法</a></li>
+        <li><a href="price.html">料金システム</a></li>
+        <li><a href="voice.html">患者さまの声</a></li>
+        <li><a href="accessAndInquiry.html">アクセス</a></li>
+      </ul>
+    </nav>
+    <a class="header__tel" href="tel:0359263250">電話 03-5926-3250</a>
+    <button class="menuBtn" type="button" aria-controls="nav" aria-expanded="false" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- 1〜3：最初の画面 -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__photo">
+        <div class="photoBox">外観写真<br>（今のサイトの、新しい院の写真を入れる）</div>
+      </div>
+      <div class="hero__body">
+        <p class="eyebrow">大山駅徒歩４分・池袋からもすぐ！</p>
+        <h1>予約制ではありません<br>直接医院へお越し下さい</h1>
+
+        <div class="today" id="hours-today">
+          <p class="today__label" id="todayLabel">受付時間</p>
+          <p class="today__time" id="todayTime">8:00〜12:30 / 15:00〜20:00</p>
+          <p class="today__note">土曜 8:00〜15:00　休診日：日曜祭日</p>
+        </div>
+
+        <div class="hero__btns">
+          <a class="btn btn--main" href="#route">道順を見る</a>
+          <a class="btn btn--sub" href="tel:0359263250">電話する 03-5926-3250</a>
+        </div>
+        <p class="hero__addr">〒173-0023 東京都板橋区大山町33-2</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- お知らせ -->
+  <section class="news">
+    <div class="wrap">
+      <div class="card">
+        <h2>お知らせ</h2>
+        <dl>
+          <dt>２０２６.１２月～２０２７.１月</dt>
+          <dd>
+            <ul>
+              <li>休診：12月6日・13日・20日・27日、1月1日〜3日・10日・11日・17日・24日・31日</li>
+              <li>午前のみ：12月30日・31日、1月4日</li>
+              <li>1月5日から通常どおり</li>
+            </ul>
+          </dd>
+          <dt>大山周辺地域のマンション開発に伴う立ち退きにより、２０２６年８月１０日～新住所はこちら</dt>
+          <dd>東京都板橋区大山町33-2（手芸用品 川越屋の跡地）。電話番号の変更はございません。</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4：道順 -->
+  <section class="section section--white" id="route">
+    <div class="wrap">
+      <h2>駅からの道順<span class="tag">仮</span></h2>
+      <ol class="route">
+        <li>
+          <div class="photoBox">写真<br>（現地で撮る）</div>
+          <div><h3>① 大山駅の出口</h3><p>東武東上線 大山駅から徒歩４分</p></div>
+        </li>
+        <li>
+          <div class="photoBox">写真<br>（現地で撮る）</div>
+          <div><h3>② 商店街の曲がり角</h3><p>文章は院に確かめて入れる</p></div>
+        </li>
+        <li>
+          <div class="photoBox">写真<br>（現地で撮る）</div>
+          <div><h3>③ 細道の入口</h3><p>パチンコ楽園の向かいの細道を入り数歩</p></div>
+        </li>
+        <li>
+          <div class="photoBox">写真<br>（現地で撮る）</div>
+          <div><h3>④ 院の入口</h3><p>文章は院に確かめて入れる</p></div>
+        </li>
+      </ol>
+      <a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%BF%E6%A9%8B%E5%8C%BA%E5%A4%A7%E5%B1%B1%E7%94%BA33-2" target="_blank" rel="noopener">Googleマップで開く</a>
+    </div>
+  </section>
+
+  <!-- 5：はじめての方へ・料金 -->
+  <section class="section">
+    <div class="wrap grid2">
+      <div class="card">
+        <h2>はじめての方へ</h2>
+        <ol class="steps">
+          <li><b>1</b>受付</li>
+          <li><b>2</b>問診・判別</li>
+          <li><b>3</b>物理療法</li>
+          <li><b>4</b>手技</li>
+          <li><b>5</b>説明</li>
+          <li><b>6</b>会計</li>
+        </ol>
+        <a class="more" href="forGuest.html">流れをくわしく見る</a>
+      </div>
+      <div class="card">
+        <h2>料金の目安</h2>
+        <table class="price">
+          <caption>3割負担の場合</caption>
+          <thead>
+            <tr><th scope="col"></th><th scope="col">初検料</th><th scope="col">再検料（2回目以降）</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">1部位</th><td>￥1,000</td><td>￥350</td></tr>
+            <tr><th scope="row">2部位</th><td>￥1,200</td><td>￥500</td></tr>
+            <tr><th scope="row">3部位</th><td>￥1,400</td><td>￥650</td></tr>
+          </tbody>
+        </table>
+        <a class="more" href="price.html">1割・2割負担、保険外治療はこちら</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 紹介文（今のトップの文章） -->
+  <section class="section section--white intro">
+    <div class="wrap">
+      <h2>大山駅徒歩４分・池袋からもすぐ！<br>スーパーヨシヤのすぐ近く<br>土曜日も受付している接骨院</h2>
+      <p>板橋区大山の接骨院なら、土曜日も受付している「いわた接骨院」にご相談ください。当院では確かな学問的裏付けのもと、患者さまの痛みや機能障害を回復させ、より高い運動機能の回復を目指してまいります。</p>
+      <p style="margin-top:1rem">捻挫・打撲などのご相談を受け付けてます。各種保険取扱い。</p>
+      <a class="more" href="voice.html">患者さまの声を読む</a>
+      <a class="more" href="instrumentAndTreatment.html" style="margin-left:1.25rem">医療器具と治療法</a>
+    </div>
+  </section>
+
+  <!-- 6：受付時間と地図 -->
+  <section class="section" id="hours">
+    <div class="wrap accessGrid">
+      <div>
+        <h2>受付時間</h2>
+        <table class="hours">
+          <thead>
+            <tr><th scope="col">受付時間</th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col">土</th><th scope="col">日</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">8:00〜12:30</th><td class="on">●</td><td class="on">●</td><td class="on">●</td><td class="on">●</td><td class="on">●</td><td class="on" rowspan="2">8:00<br>〜<br>15:00</td><td class="off" rowspan="2">休</td></tr>
+            <tr><th scope="row">15:00〜20:00</th><td class="on">●</td><td class="on">●</td><td class="on">●</td><td class="on">●</td><td class="on">●</td></tr>
+          </tbody>
+        </table>
+        <p class="hours__note">休診日：日曜祭日<br>〒173-0023 東京都板橋区大山町33-2<br>電話 <a href="tel:0359263250">03-5926-3250</a></p>
+      </div>
+      <div class="map">
+        <div class="photoBox">地図<br>（今のサイトのGoogleマップの埋め込みを入れる）</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>いわた接骨院</strong></p>
+    <p>〒173-0023 東京都板橋区大山町33-2　電話 03-5926-3250</p>
+    <p>東武東上線 大山駅徒歩４分</p>
+    <small>Copyright (C) 2010-2027 iwata bonesetter's office All Rights Reserved.</small>
+  </div>
+</footer>
+
+<nav class="fixedBar" aria-label="よく使うメニュー">
+  <a class="fixedBar__main" href="#route">道順を見る</a>
+  <a href="tel:0359263250">電話する</a>
+  <a href="#hours">受付時間</a>
+</nav>
+
+<script>
+// ハンバーガーメニュー
+const menuBtn = document.querySelector('.menuBtn');
+const nav = document.getElementById('nav');
+menuBtn.addEventListener('click', () => {
+  const open = nav.classList.toggle('is-open');
+  menuBtn.setAttribute('aria-expanded', String(open));
+  menuBtn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+});
+nav.addEventListener('click', (e) => {
+  if (e.target.closest('a')) {
+    nav.classList.remove('is-open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }
+});
+
+// 今日の受付
+const FULL = '8:00〜12:30 / 15:00〜20:00';
+const HOURS = { 月: FULL, 火: FULL, 水: FULL, 木: FULL, 金: FULL, 土: '8:00〜15:00' };
+// 日曜以外で休む日（祝日・年末年始）。お知らせを見て人が書き足す
+const CLOSED = ['2027-01-01', '2027-01-02', '2027-01-11'];
+// いつもと時間が違う日
+const SPECIAL = { '2026-12-30': '8:00〜12:30（午前のみ）', '2026-12-31': '8:00〜12:30（午前のみ）', '2027-01-04': '8:00〜12:30（午前のみ）' };
+
+const now = new Date();
+const ymd = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Tokyo' }).format(now);
+const day = new Intl.DateTimeFormat('ja-JP', { timeZone: 'Asia/Tokyo', weekday: 'short' }).format(now);
+const closed = CLOSED.includes(ymd) || !HOURS[day];
+
+document.getElementById('todayLabel').textContent = `今日（${day}）の受付`;
+document.getElementById('todayTime').textContent = closed ? 'お休みです' : (SPECIAL[ymd] || HOURS[day]);
+</script>
+</body>
+</html>
